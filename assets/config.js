@@ -7,9 +7,8 @@ window.EVEN_CONFIG = {
   phone: '16893336828',
   phoneDisplay: '(689) 333-6828',
 
-  // TODO: WhatsApp number, digits only with country code (e.g. '14075551234').
-  // While empty, the WhatsApp button opens a text message to the main phone instead.
-  whatsapp: '',
+  // WhatsApp number, digits only with country code.
+  whatsapp: '16893336828',
 
   // Even Solutions Meta Pixel (dataset in the Even Solutions business portfolio).
   metaPixelId: '4157427234549939',
